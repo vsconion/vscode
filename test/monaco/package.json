@@ -19,7 +19,7 @@
     "chai": "^4.2.0",
     "css-loader": "^6.9.1",
     "file-loader": "^6.2.0",
-    "glob": "^5.0.13",
+    "glob": "^14.0.6",
     "playwright": "^1.61.1",
     "style-loader": "^3.3.2",
     "warnings-to-errors-webpack-plugin": "^2.3.0",
